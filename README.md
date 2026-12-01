@@ -5,15 +5,15 @@
 
  _         _    ___  _  _              Welcome to my GitHub profile!
 | |__  ___| |_ / _ \| || |              
-| '_ \/ __| __| | | | || |_             - I'm a 18-years-old IT student from Spain. 
+| '_ \/ __| __| | | | || |_             - I'm a 19-years-old IT student from Spain. 
 | |_) \__ | |_| |_| |__   _|            - Enthusiast about the cyber world - Pentesting Path.
-|_.__/|___/\__|\___/   |_|              - CyberSources - Cyber Community (2k).
+|_.__/|___/\__|\___/   |_|              - CyberSources - Cybersecurity Community (50k).
                              
 ```
 
 ## Projects 🗂️
 - Doing payloads for Flipper Zero and Rubber Ducky (Hak5).
-- Updating [**cybersources**](https://github.com/brunoooost/cybersources), the project with all cybersecurity tools and resources.
+- Updating [**cybersources**](https://github.com/bst04/cybersources), the project with all cybersecurity tools and resources.
 
 ## Repos 📁
 |Repository|Description|Language|
